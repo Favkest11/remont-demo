@@ -1,0 +1,13 @@
+{
+  "name": "remont-demo",
+  "private": true,
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix web && node scripts/setup.js",
+    "dev": "concurrently -k -n api,web \"npm run dev --prefix server\" \"npm run dev --prefix web\"",
+    "build": "npm run build --prefix web",
+    "start": "concurrently -k -n api,web \"npm start --prefix server\" \"npm start --prefix web\"",
+    "test": "npm test --prefix server"
+  },
+  "engines": { "node": ">=22.13" },
+  "devDependencies": { "concurrently": "^9.0.0" }
+}
