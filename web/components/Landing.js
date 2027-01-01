@@ -1,4 +1,5 @@
 import { site } from '../config/site';
+import Compare from './Compare';
 
 export default function Landing({ t }) {
   return (
@@ -18,6 +19,7 @@ export default function Landing({ t }) {
               <p>{t.hero.text}</p>
             </div>
           </div>
+          <Compare className="compare-hero" before={site.heroBefore} after={site.heroAfter} t={t.compare} start={27} eager />
         </section>
       </main>
 
